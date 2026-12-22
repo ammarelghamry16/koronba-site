@@ -23,6 +23,7 @@ section+section{border-top:1px solid #d5ddd0;margin-top:2.5rem;padding-top:1rem}
 <li>اسمك ورقم الواتساب لو كتبته: عشان المحل يعرف الطلب لمين.</li>
 <li>عنوان التوصيل اللي بتكتبه (المنطقة، الشارع، العمارة، الدور، علامة مميزة).</li>
 <li>طلباتك: الأصناف والكميات والأسعار والدفع وأي ملاحظة بتكتبها.</li>
+<li>اللي بتكتبه في «اكتب طلبك»: التطبيق بيقراه على موبايلك عشان يجهّزلك السلة، ومش بنخزّنه. لو فيه كلام التطبيق مفهمهوش، ممكن الكلام ده بس يتبعت لذكاء اصطناعي يقراه (شوف «مين بيشوف بياناتك»).</li>
 <li>الصور اللي بتختارها بنفسك: صورة تحويل إنستاباي أو فودافون كاش، وصور مشكلة في طلب. التطبيق مبيشوفش أي صورة تانية على موبايلك.</li>
 <li>عنوان الإشعارات بتاع موبايلك (push token): عشان نبعتلك حالة طلبك، ولو وافقت، العروض والأصناف والأسعار الجديدة.</li>
 <li>موافقتك على إشعارات العروض أو إيقافها، ووقتها. مقفولة لحد ما توافق، وتقدر توقفها في أي وقت من حسابي.</li>
@@ -34,6 +35,7 @@ section+section{border-top:1px solid #d5ddd0;margin-top:2.5rem;padding-top:1rem}
 <ul>
 <li>صاحب المحل والموظفين بيشوفوا اسمك ورقمك وعنوانك وطلباتك وصورك عشان يحضّروا الطلب ويوصّلوه.</li>
 <li>بنستخدم شركات بتقدّم الخدمة دي بس: Supabase (تخزين البيانات والصور)، وواتساب من Meta أو Twilio (توصيل كود الدخول لرقمك)، وGmail من Google (إيميلات الأكواد)، وGoogle وApple (الدخول بحساباتهم لو اخترت كده)، وExpo وGoogle وApple (توصيل الإشعارات)، وSentry (تقارير الأعطال).</li>
+<li>في «اكتب طلبك»، الكلام اللي التطبيق مفهمهوش ممكن يروح لـ Gemini من Google من غير اسمك أو رقمك أو عنوانك. Google ممكن تراجع الكلام ده وتستخدمه في تحسين خدماتها، فمتكتبش فيه بيانات شخصية.</li>
 <li>مش بنبيع بياناتك ولا بنشاركها مع حد للإعلانات.</li>
 </ul>
 <h2>بنحتفظ بيها قد إيه</h2>
@@ -41,6 +43,7 @@ section+section{border-top:1px solid #d5ddd0;margin-top:2.5rem;padding-top:1rem}
 <li>بياناتك بتفضل طول ما حسابك موجود.</li>
 <li>لما تمسح حسابك بنمسح رقمك وإيميلك واسمك وعناوينك وصورك ورصيدك وعنوان الإشعارات. الطلبات القديمة بتفضل في حسابات المحل من غير أي بيانات عنك.</li>
 <li>سجل أكواد الدخول (الرقم والوقت) بيتمسح بعد يوم.</li>
+<li>لو «اكتب طلبك» استخدم الذكاء الاصطناعي، بنسجّل رمز متشفّر للحساب أو الجهاز والوقت بس، عشان نمنع الاستخدام الزيادة، وبيتمسح بعد يوم.</li>
 </ul>
 <h2>إزاي تمسح حسابك</h2>
 <ul>
@@ -69,6 +72,7 @@ section+section{border-top:1px solid #d5ddd0;margin-top:2.5rem;padding-top:1rem}
 <li>Your name and, if you give it, your WhatsApp number: so the shop knows whose order it is.</li>
 <li>The delivery address you type (area, street, building, floor, landmark).</li>
 <li>Your orders: items, amounts, prices, payment and any note you write.</li>
+<li>What you type in “Write your order”: the app reads it on your phone to fill your cart, and we do not store it. If it has words the app does not understand, only those words may be sent to an AI to read them (see “Who sees your data”).</li>
 <li>Photos you pick yourself: your InstaPay or Vodafone Cash transfer screenshot, and photos of a problem with an order. The app never sees any other photo on your phone.</li>
 <li>Your phone's notification address (push token): to tell you how your order is going and, if you agree, about offers, new items and new prices.</li>
 <li>Whether you agreed to offer notifications or stopped them, and when. They are off until you agree, and you can stop them any time in Account.</li>
@@ -80,6 +84,7 @@ section+section{border-top:1px solid #d5ddd0;margin-top:2.5rem;padding-top:1rem}
 <ul>
 <li>The shop owner and staff see your name, number, address, orders and photos, to prepare and deliver your order.</li>
 <li>We use companies that provide this service only: Supabase (stores the data and photos), WhatsApp by Meta or Twilio (delivers your login code), Gmail by Google (sends code emails), Google and Apple (sign-in with their accounts, if you choose it), Expo, Google and Apple (deliver notifications), and Sentry (crash reports).</li>
+<li>In “Write your order”, words the app does not understand may go to Gemini by Google, without your name, number or address. Google may review those words and use them to improve its services, so do not write personal details there.</li>
 <li>We do not sell your data or share it with anyone for advertising.</li>
 </ul>
 <h2>How long we keep it</h2>
@@ -87,6 +92,7 @@ section+section{border-top:1px solid #d5ddd0;margin-top:2.5rem;padding-top:1rem}
 <li>Your data is kept while your account exists.</li>
 <li>When you delete your account we delete your number, email, name, addresses, photos, credit and notification address. Past orders stay in the shop’s accounts without any details about you.</li>
 <li>The record of login codes (number and time) is deleted after one day.</li>
+<li>If “Write your order” uses the AI, we note only a scrambled code for the account or device and the time, to prevent overuse, and delete it after one day.</li>
 </ul>
 <h2>How to delete your account</h2>
 <ul>
